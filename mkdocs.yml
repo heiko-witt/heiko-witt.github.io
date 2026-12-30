@@ -1,7 +1,6 @@
 site_name: H W
 nav:
   - Home: index.md
-  - Repositories: repos.md
   - About:
       - Overview: about.md
       - Release Notes: about/release-notes.md

@@ -1,0 +1,6 @@
+# Global owners
+* @heiko-witt
+
+# Specific paths
+/docs/ @heiko-witt
+/mkdocs.yml @heiko-witt
